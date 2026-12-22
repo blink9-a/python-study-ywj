@@ -150,4 +150,8 @@
 - 오늘 한 일 (Work Done): 삼중 반복문의 구조 및 실행 흐름 이해
 - 다음 작업 (Next Step): 삼중 반복문을 활용한 문제 실습
 
+### 2026-12-22
+
+- 오늘 한 일 (Work Done): AI를 활용한 Python 기반 POS 시뮬레이션 게임 제작 및 Python 문법 퀴즈
+- 다음 작업 (Next Step): Codex를 활용한 POS 시뮬레이션 게임 개발
 
