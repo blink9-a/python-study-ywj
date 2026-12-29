@@ -155,3 +155,11 @@
 - 오늘 한 일 (Work Done): AI를 활용한 Python 기반 POS 시뮬레이션 게임 제작 및 Python 문법 퀴즈
 - 다음 작업 (Next Step): Codex를 활용한 POS 시뮬레이션 게임 개발
 
+### 2026-12-29
+
+- 오늘 한 일 (Work Done): 반복문과 조건문을 활용한 3D 객체의 색상 및 크기 제어와 계층적 회전 구현
+- 다음 작업 (Next Step): Codex를 활용한 POS 시뮬레이션 게임 개발
+
+
+
+
