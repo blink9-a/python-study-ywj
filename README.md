@@ -160,6 +160,9 @@
 - 오늘 한 일 (Work Done): 반복문과 조건문을 활용한 3D 객체의 색상 및 크기 제어와 계층적 회전 구현
 - 다음 작업 (Next Step): Codex를 활용한 POS 시뮬레이션 게임 개발
 
+### 2026-12-31
 
+- 오늘 한 일 (Work Done): Codex 주요 기능 탐색 및 컴퓨터 조작 기능과 Roblox Studio 연동 확인
+- 다음 작업 (Next Step): Codex를 활용한 POS 시뮬레이션 게임 개발
 
 
